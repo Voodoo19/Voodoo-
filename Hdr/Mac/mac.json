@@ -2,8 +2,8 @@
   "portals": [
     {
       "name": "Portal 1",
-      "url": "http://hd-max.org:8080",
-      "mac": "00:1A:79:BA:77:B4"
+      "url": "http://d.tvdark.eu:80",
+      "mac": "00:1A:79:99:9B:3D"
     },
     {
       "name": "Portal 2",
